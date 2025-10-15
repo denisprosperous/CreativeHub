@@ -1,13 +1,461 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreativeHub - Digital Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Sticky Navigation -->
+    <nav class="sticky-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>CreativeHub</h2>
+            </div>
+            <div class="nav-search">
+                <input type="text" placeholder="Search digital products..." class="search-input">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="nav-actions">
+                <button class="nav-btn"><i class="fas fa-heart"></i></button>
+                <button class="nav-btn cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="nav-btn"><i class="fas fa-user"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Discover Digital Creativity</h1>
+                <p class="hero-subtitle">Premium digital art, templates, courses, and tools for creators, entrepreneurs, and design enthusiasts</p>
+                <button class="cta-button">Explore Now</button>
+            </div>
+            <div class="hero-preview">
+                <div class="preview-grid">
+                    <div class="preview-item active" data-category="wall-art">
+                        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=300&h=300&fit=crop" alt="Digital Wall Art">
+                        <div class="preview-overlay">
+                            <span>Wall Art</span>
+                        </div>
+                    </div>
+                    <div class="preview-item" data-category="templates">
+                        <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=300&h=300&fit=crop" alt="Canva Templates">
+                        <div class="preview-overlay">
+                            <span>Templates</span>
+                        </div>
+                    </div>
+                    <div class="preview-item" data-category="ebooks">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=300&h=300&fit=crop" alt="E-books">
+                        <div class="preview-overlay">
+                            <span>E-books</span>
+                        </div>
+                    </div>
+                    <div class="preview-item" data-category="mockups">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=300&h=300&fit=crop" alt="Stock Photos">
+                        <div class="preview-overlay">
+                            <span>Mockups</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-pattern"></div>
+    </section>
+
+    <!-- Category Grid -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="wall-art">
+                    <div class="category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Wall Art</h3>
+                    <p>Digital prints & illustrations</p>
+                    <span class="category-count">2,500+ items</span>
+                </div>
+                <div class="category-card" data-category="templates">
+                    <div class="category-icon">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3>Templates</h3>
+                    <p>Canva & design templates</p>
+                    <span class="category-count">1,800+ items</span>
+                </div>
+                <div class="category-card" data-category="ebooks">
+                    <div class="category-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>E-books</h3>
+                    <p>Guides & digital books</p>
+                    <span class="category-count">450+ items</span>
+                </div>
+                <div class="category-card" data-category="mockups">
+                    <div class="category-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Mockups</h3>
+                    <p>Stock photos & mockups</p>
+                    <span class="category-count">3,200+ items</span>
+                </div>
+                <div class="category-card" data-category="courses">
+                    <div class="category-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Courses</h3>
+                    <p>Mini-courses & tutorials</p>
+                    <span class="category-count">180+ items</span>
+                </div>
+                <div class="category-card" data-category="notion">
+                    <div class="category-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h3>Notion</h3>
+                    <p>Dashboards & templates</p>
+                    <span class="category-count">320+ items</span>
+                </div>
+                <div class="category-card" data-category="planners">
+                    <div class="category-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Planners</h3>
+                    <p>Printable planners & organizers</p>
+                    <span class="category-count">650+ items</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Gallery -->
+    <section class="product-gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <h2 class="section-title">Featured Products</h2>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All</button>
+                    <button class="filter-tab" data-filter="trending">Trending</button>
+                    <button class="filter-tab" data-filter="new">New</button>
+                    <button class="filter-tab" data-filter="bestsellers">Bestsellers</button>
+                </div>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Creator Spotlight -->
+    <section class="creator-spotlight">
+        <div class="container">
+            <h2 class="section-title">Featured Creators</h2>
+            <div class="creators-grid">
+                <div class="creator-card">
+                    <div class="creator-avatar">
+                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face" alt="Sarah Chen">
+                    </div>
+                    <h3>Sarah Chen</h3>
+                    <p class="creator-title">Digital Artist & Designer</p>
+                    <p class="creator-bio">Creating minimalist wall art and productivity templates for modern professionals.</p>
+                    <div class="creator-stats">
+                        <span>2.5k followers</span>
+                        <span>•</span>
+                        <span>180 products</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="creator-card">
+                    <div class="creator-avatar">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Marcus Johnson">
+                    </div>
+                    <h3>Marcus Johnson</h3>
+                    <p class="creator-title">Productivity Expert</p>
+                    <p class="creator-bio">Specializing in Notion dashboards and digital planners for entrepreneurs.</p>
+                    <div class="creator-stats">
+                        <span>1.8k followers</span>
+                        <span>•</span>
+                        <span>95 products</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+                <div class="creator-card">
+                    <div class="creator-avatar">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face" alt="Elena Rodriguez">
+                    </div>
+                    <h3>Elena Rodriguez</h3>
+                    <p class="creator-title">Course Creator</p>
+                    <p class="creator-bio">Teaching design fundamentals through bite-sized courses and practical templates.</p>
+                    <div class="creator-stats">
+                        <span>3.2k followers</span>
+                        <span>•</span>
+                        <span>45 courses</span>
+                    </div>
+                    <button class="follow-btn">Follow</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifestyle Inspiration -->
+    <section class="lifestyle-inspiration">
+        <div class="container">
+            <h2 class="section-title">See It In Action</h2>
+            <div class="lifestyle-grid">
+                <div class="lifestyle-item">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=300&fit=crop" alt="Modern workspace">
+                    <div class="lifestyle-overlay">
+                        <h3>Modern Workspace</h3>
+                        <p>Digital wall art in a contemporary office</p>
+                    </div>
+                </div>
+                <div class="lifestyle-item">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=300&fit=crop" alt="Design process">
+                    <div class="lifestyle-overlay">
+                        <h3>Design Process</h3>
+                        <p>Templates in action during creative work</p>
+                    </div>
+                </div>
+                <div class="lifestyle-item">
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=300&fit=crop" alt="Reading corner">
+                    <div class="lifestyle-overlay">
+                        <h3>Reading Corner</h3>
+                        <p>E-books and planners in a cozy space</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Get Your Free Starter Pack</h2>
+                    <p>Join 50,000+ creators and get instant access to our free digital starter pack including templates, wall art, and productivity tools.</p>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" class="email-input">
+                    <button class="subscribe-btn">Get Free Pack</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Community -->
+    <section class="trust-community">
+        <div class="container">
+            <div class="testimonials">
+                <h2 class="section-title">What Our Community Says</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The quality of digital products here is incredible. I've transformed my workspace with their wall art collection."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=face" alt="Alex Thompson">
+                            <div>
+                                <h4>Alex Thompson</h4>
+                                <span>Freelance Designer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The Notion templates have completely organized my business. Worth every penny!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="Maria Garcia">
+                            <div>
+                                <h4>Maria Garcia</h4>
+                                <span>Entrepreneur</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The mini-courses are perfect for busy professionals. I learned so much in just 30 minutes!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop&crop=face" alt="David Kim">
+                            <div>
+                                <h4>David Kim</h4>
+                                <span>Marketing Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="social-proof">
+                <h3>Join Our Community</h3>
+                <div class="social-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Active Users</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">15K+</span>
+                        <span class="stat-label">Products</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Recommendations -->
+    <section class="ai-recommendations">
+        <div class="container">
+            <h2 class="section-title">Recommended for You</h2>
+            <div class="recommendations-carousel">
+                <div class="recommendation-item">
+                    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=200&h=200&fit=crop" alt="Recommended product">
+                    <h4>Minimalist Wall Art Set</h4>
+                    <p class="price">$12.99</p>
+                    <div class="ai-badge">AI Recommended</div>
+                </div>
+                <div class="recommendation-item">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=200&h=200&fit=crop" alt="Recommended product">
+                    <h4>Productivity Template Pack</h4>
+                    <p class="price">$8.99</p>
+                    <div class="ai-badge">AI Recommended</div>
+                </div>
+                <div class="recommendation-item">
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=200&h=200&fit=crop" alt="Recommended product">
+                    <h4>Digital Planner Bundle</h4>
+                    <p class="price">$15.99</p>
+                    <div class="ai-badge">AI Recommended</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Latest from Our Blog</h2>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=250&fit=crop" alt="Blog post">
+                    <div class="blog-content">
+                        <span class="blog-category">Design Tips</span>
+                        <h3>10 Ways to Transform Your Workspace with Digital Art</h3>
+                        <p>Discover how to create an inspiring workspace using digital wall art and design elements.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?w=400&h=250&fit=crop" alt="Blog post">
+                    <div class="blog-content">
+                        <span class="blog-category">Productivity</span>
+                        <h3>Notion Dashboard Setup: A Complete Guide</h3>
+                        <p>Learn how to create the perfect Notion dashboard for maximum productivity and organization.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400&h=250&fit=crop" alt="Blog post">
+                    <div class="blog-content">
+                        <span class="blog-category">Tutorials</span>
+                        <h3>Canva Template Design: Pro Tips</h3>
+                        <p>Master the art of creating professional Canva templates that stand out from the crowd.</p>
+                        <a href="#" class="read-more">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CreativeHub</h3>
+                    <p>Your one-stop destination for premium digital creativity.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Wall Art</a></li>
+                        <li><a href="#">Templates</a></li>
+                        <li><a href="#">E-books</a></li>
+                        <li><a href="#">Mockups</a></li>
+                        <li><a href="#">Courses</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Get the latest updates and exclusive offers.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CreativeHub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick View Modal -->
+    <div class="modal-overlay" id="quickViewModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modalImage" src="" alt="">
+                </div>
+                <div class="modal-info">
+                    <h3 id="modalTitle"></h3>
+                    <p id="modalDescription"></p>
+                    <div class="modal-price">
+                        <span class="price" id="modalPrice"></span>
+                        <span class="original-price" id="modalOriginalPrice"></span>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                        <button class="instant-download-btn">Instant Download</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>
